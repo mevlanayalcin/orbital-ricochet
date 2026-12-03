@@ -348,7 +348,7 @@ function spawnParticles(x, z, color, count=16, speed=11) {
 }
 
 function createPlayer(id, x, z, color, accent) {
-  const mesh = buildShipMesh(color, accent, id === 1);
+  const mesh = buildShipMesh(color, accent, false);
   mesh.position.set(x, 0.5, z);
   scene.add(mesh);
   return { id, x, z, vx: 0, vz: 0, angle: 0, hp: 100, maxHp: 100, cd: 0, dashCd: 0, invuln: 0, color, mesh };
